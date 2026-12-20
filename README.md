@@ -18,7 +18,7 @@
 ### ⚡ About Me
 
 * 🤖 **Status:** 2nd-year Computer Science Engineering student
-* 🛠️ **Current Tooling:** Exploring Cybersecurity and full-stack development
+* 🛠️ **Current Tooling:** Exploring Cybersecurity, getting into Open-Source, learning full-stack dev
 * ☕ **Brushing up:** Java fundamentals
 * 🌱 **Learning Rate:** Always learning and getting better
 
