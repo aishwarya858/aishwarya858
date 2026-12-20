@@ -2,9 +2,13 @@
 
 <img src="header.svg" alt="Aishwarya A S, CS student" width="100%" />
 
-<a href="https://www.linkedin.com/in/aishwarya-a-s09/">LinkedIn</a> ·
-<a href="mailto:aishwaryaas009@gmail.com">Email</a>
+<br/>
 
+<a href="https://www.linkedin.com/in/aishwarya-a-s09/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" alt="LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="mailto:aishwaryaas009@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Email" /></a>
+
+</div>
 </div>
 
 ---
