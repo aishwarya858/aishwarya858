@@ -1,15 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:5b21b6,100:f97316&height=180&section=header&text=Hello%20there%2C%20I'm%20Aishwarya%20A%20S&fontColor=ffffff&fontSize=36&fontAlignY=50&animation=twinkling" width="100%" />
+<img src="header.svg" alt="Aishwarya A S, CS student" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Full-Stack+Explorer;Learning+Git+%26+Open+Source" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/aishwarya-a-s09/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0E76A8" /></a>
-<a href="mailto:aishwaryaas009@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335" /></a>
+<a href="https://www.linkedin.com/in/aishwarya-a-s09/">LinkedIn</a> ·
+<a href="mailto:aishwaryaas009@gmail.com">Email</a>
 
 </div>
 
